@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm Namitha N G 👋
 
-<!--
-**namitha-n-ganesh/namitha-n-ganesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science & Information Technology Student at REVA University
 
-Here are some ideas to get you started:
+💻 Passionate about Software Development, Full-Stack Development and Problem Solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+- Java
+- Python
+- JavaScript
+- React.js
+- Node.js
+- MySQL
+- SQLite
+- HTML
+- CSS
+- Git & GitHub
+- Linux (Basic)
+- Bash (Basic)
+
+## Featured Projects
+
+### 🏥 SENITO Healthcare
+A healthcare platform connecting patients and caregivers.
+
+Tech Stack:
+Java • React.js • Node.js • SQLite
+
+### 📋 Smart Complaint Management System
+Complaint management platform with ML-based complaint categorization.
+
+Tech Stack:
+Python • SQL • Bootstrap • Chart.js
+
+## Certifications
+
+- IBM SkillsBuild – Big Data (Spark & Hadoop)
+- Cisco – Introduction to Cybersecurity
+- Simplilearn – Java Programming
+
+## Connect with Me
+
+LinkedIn:
+www.linkedin.com/in/namitha-n-ganesh
+
+Email:
+namithaang@gmail.com
